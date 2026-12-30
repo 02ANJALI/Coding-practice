@@ -49,4 +49,32 @@ for i in range(len(arr)):
                 prefix = prefix[:-1]
 
         return prefix
-        xxx
+        this prob solves Given the head of a linked list and a target value, check whether the target exists.
+        #class Node:
+    def __init__(self, data):
+        self.data = data
+        self.next = None
+
+# Creating nodes
+a = Node(70)
+b = Node(30)
+c = Node(40)
+
+# Connecting nodes
+a.next = b
+b.next = c
+
+head = a
+
+# Searching
+target = 30
+curr = head
+found = False
+
+while curr != None:
+    if curr.data == target:
+        found = True
+        break
+    curr = curr.next
+
+print(found)
