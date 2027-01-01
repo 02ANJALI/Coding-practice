@@ -14,7 +14,7 @@ for i in range(len(arr)):
 
         return nums
         class Solution:
-    def removeDuplicates(self, nums):
+    def removeDuplicates(self, nums):h
         if not nums:
             return 0
 
